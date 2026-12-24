@@ -6,6 +6,16 @@ run = """
 cd fe && pnpm run dev
 """
 
+[tasks.sb]
+run = """
+cd fe && pnpm storybook
+"""
+
+[tasks.test]
+run = """
+cd fe && pnpm run test
+"""
+
 [tasks.be-run]
 run = """
 cd be && go run . serve

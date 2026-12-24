@@ -4,10 +4,10 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "panda --watch & vite dev",
-    "build": "panda && vite build",
+    "dev": "svelte-kit sync && panda && (panda --watch & vite dev)",
+    "build": "svelte-kit sync && panda && vite build",
     "preview": "vite preview",
-    "prepare": "panda codegen && (svelte-kit sync || echo '')",
+    "prepare": "svelte-kit sync && panda codegen",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "lint": "prettier --check . && eslint .",

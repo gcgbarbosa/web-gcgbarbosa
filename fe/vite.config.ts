@@ -5,7 +5,7 @@ import { sveltekit } from '@sveltejs/kit/vite';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { storybookTest } from '@storybook/addon-vitest/vitest-plugin';
-import adapter from '@sveltejs/adapter-auto';
+import adapter from '@sveltejs/adapter-static';
 
 const dirname =
   typeof __dirname !== 'undefined' ? __dirname : path.dirname(fileURLToPath(import.meta.url));
@@ -19,7 +19,11 @@ export default defineConfig({
           async: true
         }
       },
-      adapter: adapter(),
+      adapter: adapter({
+        pages: '../be/pb_public',
+        assets: '../be/pb_public',
+        fallback: 'index.html'
+      }),
       alias: {
         'styled-system': './styled-system/*'
       },

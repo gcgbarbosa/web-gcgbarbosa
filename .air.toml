@@ -15,7 +15,7 @@ delay = 1000
 entrypoint = ["./be/tmp/main"]
 
 include_dir = ["be"]
-exclude_dir = ["be/tmp", "be/pb_data", "src", "static"]
+exclude_dir = ["be/tmp", "be/pb_data", "be/pb_public", "src", "static"]
 exclude_file = []
 exclude_regex = ["_test.go", ".md", ".yaml", ".ts", ".svelte", ".json"]
 exclude_unchanged = false

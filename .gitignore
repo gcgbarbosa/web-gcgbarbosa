@@ -9,3 +9,5 @@ node_modules/
 build-errors.log
 be/tmp/
 be/pb_data/
+be/pb_public/*
+!be/pb_public/.gitkeep

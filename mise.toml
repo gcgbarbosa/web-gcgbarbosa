@@ -6,6 +6,11 @@ run = """
 cd fe && pnpm run dev
 """
 
+[tasks.fe-build]
+run = """
+cd fe && pnpm run build
+"""
+
 [tasks.sb]
 run = """
 cd fe && pnpm storybook

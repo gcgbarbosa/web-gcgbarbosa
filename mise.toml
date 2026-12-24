@@ -1,5 +1,15 @@
+[settings.npm]
+package_manager = "pnpm"
+
 [env]
 _.file = ".env"
+
+[tools]
+node = "latest"
+pnpm = "11"
+go = "latest"
+"npm:@commitlint/cli" = "latest"
+yamllint = "latest"
 
 [tasks.fe]
 run = """

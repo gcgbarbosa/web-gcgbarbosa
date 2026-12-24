@@ -42,4 +42,4 @@ pre-commit:
 commit-msg:
   commands:
     conventional-commit:
-      run: npx commitlint --default-config --edit {1}
+      run: commitlint --default-config --edit {1}
